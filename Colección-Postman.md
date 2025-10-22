@@ -4,7 +4,7 @@
 
 ## Instrucciones para importar el json.
 
-Paso 1 (En Postman, dar click "Import"):
+Paso 1 (En Postman, dar click en "Import"):
 
 Paso 2 (En drop anywhere import, Click "files"):
 

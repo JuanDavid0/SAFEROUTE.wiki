@@ -1,0 +1,11 @@
+## CLick en el siguiente enlace para descargar el json para **SAFE ROUTE**.
+
+[SAFE ROUTE - SAFEROUTE.postman_collection](https://drive.google.com/file/d/12HCBvDT1NYK0uLIIGdbJZCQ_2kxPGGoX/view?usp=drive_link)
+
+## Instrucciones para importar el json.
+
+Paso 1 (Click "Import"):
+
+Paso 2 (En drop anywhere import, Click "files"):
+
+Paso 3 (Buscar el Json descargado, seleccionarlo y hacer click en "Open"):

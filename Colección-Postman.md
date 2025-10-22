@@ -10,4 +10,4 @@ Paso 2 (En drop anywhere import, Click "files"):
 
 Paso 3 (Buscar el Json descargado, seleccionarlo y hacer click en "Open"):
 
-https://drive.google.com/uc?export=view&id=19iDJ_lZ_1JZ2LSQxziYV09gMtljmYh-4
+<img width="1920" alt="2" src="https://drive.google.com/uc?export=view&id=19iDJ_lZ_1JZ2LSQxziYV09gMtljmYh-4" />

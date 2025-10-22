@@ -1,1 +1,1 @@
-<img width="1920" alt="2" src="https://safe-route-s3.s3.us-east-1.amazonaws.com/saferoute-bg.jpg" />
+<img width="1920" alt="2" src="https://drive.google.com/uc?export=view&id=1oIThfNiZaKdx77U6YNixF0FxzGk8uo4j" />
